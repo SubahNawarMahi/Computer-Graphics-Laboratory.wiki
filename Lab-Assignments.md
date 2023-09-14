@@ -1,5 +1,7 @@
 # Lab Assignments 
 
+This are the assignments done for my Computer Graphics lab using C++ and OpenGL.
+
 ## Lab 1: 2D Car Draw & Color
  
 ### _Wireframe of the drawing:_ 
