@@ -5,7 +5,7 @@
 
 ![](https://github.com/SubahNawarMahi/Computer-Graphics-Laboratory/blob/main/output/kite.png)
 
-## Lab 1: 3D Transformation 
+## Lab 2: 3D Transformation 
 
 ### _3D Chair_
 
