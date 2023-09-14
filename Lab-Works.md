@@ -1,0 +1,9 @@
+#Lab Works
+##Lab 1: Introduction to OpenGL And 2D Transformation 
+2D Kite 
+![](https://github.com/SubahNawarMahi/Computer-Graphics-Laboratory/blob/main/output/kite.png)
+
+##Lab 1: 3D Transformation 
+3D Chair
+
+![](https://github.com/SubahNawarMahi/Computer-Graphics-Laboratory/blob/main/output/chair.png)
