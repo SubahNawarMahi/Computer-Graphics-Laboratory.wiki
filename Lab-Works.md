@@ -10,3 +10,5 @@
 ### _3D Chair_
 
 ![](https://github.com/SubahNawarMahi/Computer-Graphics-Laboratory/blob/main/output/chair.png)
+
+## Lab 3: Lighting 
