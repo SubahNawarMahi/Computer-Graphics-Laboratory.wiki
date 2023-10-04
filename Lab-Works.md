@@ -1,5 +1,5 @@
 # Lab Works
-## Lab 1: Introduction to OpenGL And 2D Transformation 
+## Lab 1: Introduction to Modern OpenGL And 2D Transformation 
 
 ### _2D Kite_
 
